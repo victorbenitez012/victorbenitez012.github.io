@@ -1,0 +1,11 @@
+﻿# Portafolio de Victor Benitez
+
+Página de presentación como desarrollador: servicios, trabajos, juegos y contacto.
+Pensada para publicarse en https://victorbenitez012.github.io/ (repo `victorbenitez012.github.io`).
+
+- `index.html`: toda la página (HTML + CSS, sin dependencias).
+- `img/`: capturas en WebP (800×500). Para renovarlas: Chrome headless `--screenshot` y pasarlas a WebP con Pillow.
+
+Pendiente: link del formulario de contacto (botón `#form`), demo pública del gestor.
+
+© Victor Benitez. Todos los derechos reservados.
