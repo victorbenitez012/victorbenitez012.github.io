@@ -6,6 +6,7 @@ Pensada para publicarse en https://victorbenitez012.github.io/ (repo `victorbeni
 - `index.html`: toda la página (HTML + CSS, sin dependencias).
 - `img/`: capturas en WebP (800×500). Para renovarlas: Chrome headless `--screenshot` y pasarlas a WebP con Pillow.
 
-Pendiente: link del formulario de contacto (botón `#form`), demo pública del gestor.
+Formulario de contacto: https://docs.google.com/forms/d/e/1FAIpQLSfyg62kZGUG0fBJyXJXyca-DD1Wu62ZbfugEugksRxVs-6dog/viewform (respuestas: https://docs.google.com/forms/d/1JXSd8BFjdrRxh8t2jsTFvphuDUChAJRUOSINItzoSRs/edit#responses).
+Pendiente: demo pública del gestor.
 
 © Victor Benitez. Todos los derechos reservados.
