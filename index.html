@@ -410,7 +410,23 @@ footer a{color:var(--tx2);text-decoration:none}
 </div></footer>
 
 <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
-<!-- contador de visitas (hits.sh) -->
-<img src="https://hits.sh/victorbenitez012.github.io/portafolio.svg" alt="" width="1" height="1" style="position:absolute;opacity:0">
+<!-- contador de visitas (hits.sh); no cuenta los navegadores marcados con ?yo=1 -->
+<script>/* No contar mis visitas: abrir una vez con ?yo=1 (se desmarca con ?yo=0). La marca vale para TODAS las páginas de victorbenitez012.github.io (mismo origen). */
+window.noContar = (() => {
+  const K = "no-contar-visitas", u = new URL(location.href), yo = u.searchParams.get("yo");
+  let mio = false;
+  try { if (yo === "1") localStorage.setItem(K, "1"); if (yo === "0") localStorage.removeItem(K); mio = localStorage.getItem(K) === "1"; } catch (_) {}
+  if (yo === "1" || yo === "0") {
+    u.searchParams.delete("yo"); history.replaceState(history.state, "", u);   // si comparte el link, no marca a otro
+    const aviso = () => { const a = document.createElement("div"); a.setAttribute("role", "status");
+      a.textContent = mio ? "✅ Listo: tus visitas desde este navegador no se cuentan (en todas tus páginas de github.io)."
+        : yo === "1" ? "⚠️ Este navegador no deja guardar la marca (¿modo privado?)." : "Este navegador vuelve a contarse.";
+      a.style.cssText = "position:fixed;left:16px;right:16px;top:90px;z-index:99999;max-width:420px;margin:auto;padding:14px 16px;border-radius:10px;background:#2b2b2b;color:#fff;font:600 16px/1.35 system-ui,sans-serif;text-align:center;box-shadow:0 4px 20px rgba(0,0,0,.35)";
+      document.body.append(a); setTimeout(() => a.remove(), 6000); };
+    document.body ? aviso() : addEventListener("DOMContentLoaded", aviso);
+  }
+  return mio || yo === "1" || !!navigator.webdriver;
+})();</script>
+<script>if (!window.noContar && location.hostname.endsWith("github.io")) { const i = new Image(); i.src = "https://hits.sh/victorbenitez012.github.io/portafolio.svg"; }</script>
 </body>
 </html>
