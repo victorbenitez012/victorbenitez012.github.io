@@ -140,6 +140,7 @@ h2{font-size:clamp(28px,3.8vw,38px);letter-spacing:-.02em;line-height:1.15;margi
 .go{margin-top:14px;font-weight:600;color:var(--ac);display:inline-flex;gap:6px;align-items:center}
 .wide{grid-column:1/-1;flex-direction:row;align-items:center}
 .wide .ico{margin:0 0 0 22px;flex:none;width:64px;height:64px;font-size:30px;border-radius:18px}
+.wide .media{flex:0 0 48%;align-self:stretch;border-bottom:0;border-right:1px solid var(--line)} .wide .media img{height:100%}
 
 /* juegos */
 .games{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
@@ -196,6 +197,7 @@ footer a{color:var(--tx2);text-decoration:none}
   .hint{display:block;font-family:var(--mono);font-size:12px;color:var(--tx3);margin-top:8px}
   .wide{flex-direction:column;align-items:stretch}
   .wide .ico{margin:20px 0 0 20px}
+  .wide .media{flex:none;border-right:0;border-bottom:1px solid var(--line)}
   .about{grid-template-columns:1fr}
   .cta{padding:40px 20px}
 }
@@ -315,7 +317,7 @@ footer a{color:var(--tx2);text-decoration:none}
       <div class="tags"><span>Python</span><span>SQLite</span><span>JavaScript</span><span>APIs</span></div><span class="go">Ver capturas →</span></div>
     </a>
     <a class="proj wide" href="https://github.com/victorbenitez012/TecleadorDeVentana-descarga" target="_blank" rel="noopener">
-      <div class="ico">⌨️</div>
+      <div class="media"><img src="img/tecleador.webp" alt="Tecleador de Ventana: lista de pasos (escribir, apretar teclas, clics) con una rutina de ejemplo" loading="lazy" width="800" height="500"><span class="badge">Windows · se descarga</span></div>
       <div class="in">
         <h3>Tecleador de Ventana</h3><p>Programa de Windows que graba y repite teclas, texto y clics en cualquier ventana. Rutinas guardadas para repetir tareas aburridas.</p>
         <div class="tags"><span>C#</span><span>WinForms</span><span>Win32</span></div><span class="go">Descargar →</span>
