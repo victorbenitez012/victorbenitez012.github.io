@@ -85,6 +85,19 @@ h2{font-size:clamp(26px,3.6vw,34px);letter-spacing:-.01em;margin:4px 0 26px}
 .tags span{font-family:var(--mono);font-size:12px;color:var(--ac2);background:rgba(124,196,255,.08);border-radius:5px;padding:2px 8px}
 .go{margin-top:14px;font-weight:600;color:var(--ac)}
 
+/* taller de código: capturas de celular */
+.taller{display:grid;grid-template-columns:1fr 1.15fr;gap:28px;align-items:center;margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
+.taller h3{font-size:24px;line-height:1.2;margin-bottom:8px}
+.taller p{color:var(--tx2)}
+.taller ul{margin:14px 0 0;padding-left:18px;color:var(--tx2);font-size:15px;display:grid;gap:5px}
+.taller li b{color:var(--tx);font-weight:600}
+.taller .new{display:inline-block;font-family:var(--mono);font-size:12px;color:var(--ac);border:1px solid #2b4a3f;border-radius:999px;padding:2px 10px;margin-bottom:12px}
+.taller .go{display:inline-block;text-decoration:none}
+.phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.phones img{width:100%;height:auto;aspect-ratio:389/720;display:block;border-radius:14px;border:3px solid #2a3546;background:var(--bg2)}
+.phones figure{margin:0}
+.phones figcaption{font-family:var(--mono);font-size:11px;color:var(--tx2);text-align:center;margin-top:6px}
+
 /* lista simple */
 .mini{display:flex;gap:14px;align-items:flex-start}
 .mini .ico{margin:0}
@@ -110,6 +123,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
   nav ul{display:none}
   .hero{padding:56px 0 40px}
   .star,.about{grid-template-columns:1fr;padding:24px}
+  .taller{grid-template-columns:1fr;padding:22px}
+  .phones{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+  .phones figure{flex:0 0 46%;scroll-snap-align:start}
   .about{padding:0}
   .num b{font-size:24px}
   section{padding:40px 0}
@@ -169,6 +185,31 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
       <div class="num"><b>2</b><small>años en uso</small></div>
       <div class="num"><b>+9k</b><small>pedidos</small></div>
       <div class="num"><b>+2.4k</b><small>clientes</small></div>
+    </div>
+  </div>
+
+  <div class="taller">
+    <div>
+      <span class="new">nuevo · gratis y sin cuenta</span>
+      <h3>Taller de código</h3>
+      <p>Un editor para aprender a programar desde el celular. Python, JavaScript, SQL, TypeScript y React corren en la misma página, sin instalar nada y sin publicidad.</p>
+      <ul>
+        <li><b>Curso por niveles:</b> lecciones cortas y pruebas automáticas, de principiante a experto.</li>
+        <li><b>Pensado para el celu:</b> barra de símbolos sobre el teclado, sugerencias, autocompletar y botón Pegar.</li>
+        <li><b>Consola en vivo</b> que espera lo que escribís, y ejecución <b>paso a paso</b> para ver cómo cambian las variables.</li>
+        <li><b>Errores explicados en castellano.</b></li>
+        <li><b>Panel de GitHub</b> para traer y subir cambios desde el teléfono.</li>
+        <li><b>IA opcional</b> para pistas: tu propia clave, Gemini gratis u Ollama en tu PC.</li>
+        <li>Se instala como app y anda sin señal.</li>
+      </ul>
+      <div class="tags"><span>JavaScript</span><span>Python (Pyodide)</span><span>SQLite</span><span>PWA</span><span>Monaco</span></div>
+      <a class="go" href="https://victorbenitez012.github.io/taller/" target="_blank" rel="noopener">Abrir en el celu →</a>
+    </div>
+    <div class="phones">
+      <figure><img src="img/taller-inicio.webp" alt="Taller de código en el celular: inicio y plan de estudio" loading="lazy" width="389" height="720"><figcaption>curso</figcaption></figure>
+      <figure><img src="img/taller-consola.webp" alt="Editor con la barra de símbolos y la consola en vivo" loading="lazy" width="389" height="720"><figcaption>editor y consola</figcaption></figure>
+      <figure><img src="img/taller-sql.webp" alt="SQL corriendo en la página, con el resultado en una tabla" loading="lazy" width="389" height="720"><figcaption>SQL</figcaption></figure>
+      <figure><img src="img/taller-github.webp" alt="Panel de GitHub con los archivos de un repositorio" loading="lazy" width="389" height="720"><figcaption>GitHub</figcaption></figure>
     </div>
   </div>
 
