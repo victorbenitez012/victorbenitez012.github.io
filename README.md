@@ -10,3 +10,4 @@ Formulario de contacto: https://docs.google.com/forms/d/e/1FAIpQLSfyg62kZGUG0fBJ
 Pendiente: demo pública del gestor.
 
 © Victor Benitez. Todos los derechos reservados.
+- `img/tecleador.webp`: ventana real del Tecleador con una rutina de ejemplo ("Cargar precios", ventana inventada "Lista de precios - Planilla de ejemplo"), capturada con PrintWindow (solo esa ventana) sobre fondo naranja oscuro.
