@@ -202,6 +202,10 @@ footer a{color:var(--tx2);text-decoration:none}
   .cta{padding:40px 20px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.cafe{flex-shrink:0;display:inline-flex;align-items:center;gap:7px;padding:7px 14px 7px 11px;border-radius:999px;background:#f2b35b;color:#2a1704;font-weight:700;font-size:14px;text-decoration:none;box-shadow:0 6px 20px -8px rgba(242,179,91,.7);transition:.15s}
+.cafe:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.cafe svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:640px){.cafe{padding:7px 11px 7px 9px;font-size:13px}.cafe .largo{display:none}}
 </style>
 </head>
 <body>
@@ -216,6 +220,7 @@ footer a{color:var(--tx2);text-decoration:none}
     <li><a href="#sobre-mi">Sobre mí</a></li>
     <li><a href="#contacto">Contacto</a></li>
   </ul>
+  <a class="cafe" href="https://cafecito.app/victorbenitez012" target="_blank" rel="noopener" aria-label="Invitame un cafecito"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M6 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/></svg><span><span class="largo">Invitame un </span>cafecito</span></a>
 </div></nav>
 
 <header class="hero"><div class="wrap">
